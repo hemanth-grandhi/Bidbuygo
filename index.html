@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TrackX - Modern Search Platform</title>
+    
+    <!-- Google Fonts - Poppins for modern typography -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    
+    <!-- Main CSS File -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header Section with Navigation -->
+    <header class="header">
+        <nav class="nav container">
+            <!-- Logo -->
+            <div class="nav__logo">
+                <i class="fas fa-search nav__logo-icon"></i>
+                <span class="nav__logo-text">TrackX</span>
+            </div>
+            
+            <!-- Navigation Menu -->
+            <ul class="nav__menu">
+                <li class="nav__item">
+                    <a href="#home" class="nav__link">Home</a>
+                </li>
+                <li class="nav__item">
+                    <a href="#search" class="nav__link">Search</a>
+                </li>
+                <li class="nav__item">
+                    <a href="#results" class="nav__link">Results</a>
+                </li>
+                <li class="nav__item">
+                    <a href="#contact" class="nav__link">Contact</a>
+                </li>
+            </ul>
+            
+            <!-- Mobile Menu Toggle -->
+            <div class="nav__toggle">
+                <i class="fas fa-bars"></i>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main">
+        <!-- Hero Section -->
+        <section id="home" class="hero">
+            <div class="hero__container container">
+                <div class="hero__content">
+                    <h1 class="hero__title">
+                        Find Your Perfect
+                        <span class="hero__title-highlight">Journey</span>
+                    </h1>
+                    <p class="hero__subtitle">
+                        Discover amazing destinations and plan your next adventure with our modern search platform. 
+                        Fast, reliable, and beautifully designed for the modern traveler.
+                    </p>
+                    <a href="#search" class="hero__button">
+                        Start Exploring
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+                
+                <!-- Hero Visual Element -->
+                <div class="hero__visual">
+                    <div class="hero__card hero__card--1">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span>Destinations</span>
+                    </div>
+                    <div class="hero__card hero__card--2">
+                        <i class="fas fa-plane"></i>
+                        <span>Travel</span>
+                    </div>
+                    <div class="hero__card hero__card--3">
+                        <i class="fas fa-star"></i>
+                        <span>Premium</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Search Section -->
+        <section id="search" class="search">
+            <div class="search__container container">
+                <div class="search__header">
+                    <h2 class="search__title">Plan Your Journey</h2>
+                    <p class="search__subtitle">Enter your departure and destination to find the best routes</p>
+                </div>
+                
+                <!-- Search Form -->
+                <form class="search__form">
+                    <div class="search__form-group">
+                        <label for="from" class="search__label">
+                            <i class="fas fa-map-marker-alt search__icon"></i>
+                            From
+                        </label>
+                        <input 
+                            type="text" 
+                            id="from" 
+                            name="from" 
+                            class="search__input" 
+                            placeholder="Enter departure city"
+                            required
+                        >
+                    </div>
+                    
+                    <div class="search__swap">
+                        <button type="button" class="search__swap-btn">
+                            <i class="fas fa-exchange-alt"></i>
+                        </button>
+                    </div>
+                    
+                    <div class="search__form-group">
+                        <label for="to" class="search__label">
+                            <i class="fas fa-map-marker-alt search__icon"></i>
+                            To
+                        </label>
+                        <input 
+                            type="text" 
+                            id="to" 
+                            name="to" 
+                            class="search__input" 
+                            placeholder="Enter destination city"
+                            required
+                        >
+                    </div>
+                    
+                    <button type="submit" class="search__button">
+                        <i class="fas fa-search"></i>
+                        Search Routes
+                    </button>
+                </form>
+            </div>
+        </section>
+
+        <!-- Results Section -->
+        <section id="results" class="results">
+            <div class="results__container container">
+                <div class="results__header">
+                    <h2 class="results__title">Popular Routes</h2>
+                    <p class="results__subtitle">Discover trending destinations and routes</p>
+                </div>
+                
+                <!-- Results Grid -->
+                <div class="results__grid">
+                    <!-- Result Card 1 -->
+                    <article class="result__card">
+                        <div class="result__image">
+                            <div class="result__image-placeholder">
+                                <i class="fas fa-city"></i>
+                            </div>
+                            <div class="result__badge">Popular</div>
+                        </div>
+                        <div class="result__content">
+                            <div class="result__route">
+                                <span class="result__from">New York</span>
+                                <i class="fas fa-arrow-right result__arrow"></i>
+                                <span class="result__to">Los Angeles</span>
+                            </div>
+                            <p class="result__description">
+                                Experience the journey from the Big Apple to the City of Angels. 
+                                Multiple transportation options available.
+                            </p>
+                            <div class="result__details">
+                                <span class="result__duration">
+                                    <i class="fas fa-clock"></i>
+                                    5h 30m
+                                </span>
+                                <span class="result__price">
+                                    <i class="fas fa-dollar-sign"></i>
+                                    From $299
+                                </span>
+                            </div>
+                            <button class="result__button">View Details</button>
+                        </div>
+                    </article>
+
+                    <!-- Result Card 2 -->
+                    <article class="result__card">
+                        <div class="result__image">
+                            <div class="result__image-placeholder">
+                                <i class="fas fa-mountain"></i>
+                            </div>
+                            <div class="result__badge">Scenic</div>
+                        </div>
+                        <div class="result__content">
+                            <div class="result__route">
+                                <span class="result__from">San Francisco</span>
+                                <i class="fas fa-arrow-right result__arrow"></i>
+                                <span class="result__to">Seattle</span>
+                            </div>
+                            <p class="result__description">
+                                Breathtaking coastal views and mountain landscapes await you 
+                                on this incredible Pacific Northwest journey.
+                            </p>
+                            <div class="result__details">
+                                <span class="result__duration">
+                                    <i class="fas fa-clock"></i>
+                                    2h 15m
+                                </span>
+                                <span class="result__price">
+                                    <i class="fas fa-dollar-sign"></i>
+                                    From $189
+                                </span>
+                            </div>
+                            <button class="result__button">View Details</button>
+                        </div>
+                    </article>
+
+                    <!-- Result Card 3 -->
+                    <article class="result__card">
+                        <div class="result__image">
+                            <div class="result__image-placeholder">
+                                <i class="fas fa-beach"></i>
+                            </div>
+                            <div class="result__badge">Tropical</div>
+                        </div>
+                        <div class="result__content">
+                            <div class="result__route">
+                                <span class="result__from">Miami</span>
+                                <i class="fas fa-arrow-right result__arrow"></i>
+                                <span class="result__to">Key West</span>
+                            </div>
+                            <p class="result__description">
+                                Island paradise awaits! Enjoy crystal clear waters and 
+                                stunning sunsets in the Florida Keys.
+                            </p>
+                            <div class="result__details">
+                                <span class="result__duration">
+                                    <i class="fas fa-clock"></i>
+                                    4h 00m
+                                </span>
+                                <span class="result__price">
+                                    <i class="fas fa-dollar-sign"></i>
+                                    From $149
+                                </span>
+                            </div>
+                            <button class="result__button">View Details</button>
+                        </div>
+                    </article>
+
+                    <!-- Result Card 4 -->
+                    <article class="result__card">
+                        <div class="result__image">
+                            <div class="result__image-placeholder">
+                                <i class="fas fa-landmark"></i>
+                            </div>
+                            <div class="result__badge">Historic</div>
+                        </div>
+                        <div class="result__content">
+                            <div class="result__route">
+                                <span class="result__from">Boston</span>
+                                <i class="fas fa-arrow-right result__arrow"></i>
+                                <span class="result__to">Washington DC</span>
+                            </div>
+                            <p class="result__description">
+                                Explore America's rich history traveling between these 
+                                two iconic East Coast destinations.
+                            </p>
+                            <div class="result__details">
+                                <span class="result__duration">
+                                    <i class="fas fa-clock"></i>
+                                    1h 30m
+                                </span>
+                                <span class="result__price">
+                                    <i class="fas fa-dollar-sign"></i>
+                                    From $129
+                                </span>
+                            </div>
+                            <button class="result__button">View Details</button>
+                        </div>
+                    </article>
+
+                    <!-- Result Card 5 -->
+                    <article class="result__card">
+                        <div class="result__image">
+                            <div class="result__image-placeholder">
+                                <i class="fas fa-tree"></i>
+                            </div>
+                            <div class="result__badge">Nature</div>
+                        </div>
+                        <div class="result__content">
+                            <div class="result__route">
+                                <span class="result__from">Denver</span>
+                                <i class="fas fa-arrow-right result__arrow"></i>
+                                <span class="result__to">Aspen</span>
+                            </div>
+                            <p class="result__description">
+                                Mountain adventure beckons! Experience the beauty of 
+                                Colorado's Rocky Mountains and pristine wilderness.
+                            </p>
+                            <div class="result__details">
+                                <span class="result__duration">
+                                    <i class="fas fa-clock"></i>
+                                    3h 45m
+                                </span>
+                                <span class="result__price">
+                                    <i class="fas fa-dollar-sign"></i>
+                                    From $219
+                                </span>
+                            </div>
+                            <button class="result__button">View Details</button>
+                        </div>
+                    </article>
+
+                    <!-- Result Card 6 -->
+                    <article class="result__card">
+                        <div class="result__image">
+                            <div class="result__image-placeholder">
+                                <i class="fas fa-music"></i>
+                            </div>
+                            <div class="result__badge">Cultural</div>
+                        </div>
+                        <div class="result__content">
+                            <div class="result__route">
+                                <span class="result__from">Nashville</span>
+                                <i class="fas fa-arrow-right result__arrow"></i>
+                                <span class="result__to">New Orleans</span>
+                            </div>
+                            <p class="result__description">
+                                Immerse yourself in America's musical heritage traveling 
+                                from Music City to the Big Easy.
+                            </p>
+                            <div class="result__details">
+                                <span class="result__duration">
+                                    <i class="fas fa-clock"></i>
+                                    6h 20m
+                                </span>
+                                <span class="result__price">
+                                    <i class="fas fa-dollar-sign"></i>
+                                    From $179
+                                </span>
+                            </div>
+                            <button class="result__button">View Details</button>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer Section -->
+    <footer id="contact" class="footer">
+        <div class="footer__container container">
+            <div class="footer__content">
+                <!-- Company Info -->
+                <div class="footer__section">
+                    <div class="footer__logo">
+                        <i class="fas fa-search footer__logo-icon"></i>
+                        <span class="footer__logo-text">TrackX</span>
+                    </div>
+                    <p class="footer__description">
+                        Your trusted companion for discovering amazing journeys and 
+                        connecting destinations around the world.
+                    </p>
+                    <div class="footer__social">
+                        <a href="#" class="footer__social-link">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="#" class="footer__social-link">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                        <a href="#" class="footer__social-link">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="#" class="footer__social-link">
+                            <i class="fab fa-linkedin-in"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Quick Links -->
+                <div class="footer__section">
+                    <h3 class="footer__title">Quick Links</h3>
+                    <ul class="footer__links">
+                        <li><a href="#home" class="footer__link">Home</a></li>
+                        <li><a href="#search" class="footer__link">Search</a></li>
+                        <li><a href="#results" class="footer__link">Popular Routes</a></li>
+                        <li><a href="#" class="footer__link">About Us</a></li>
+                        <li><a href="#" class="footer__link">Help Center</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact Information -->
+                <div class="footer__section">
+                    <h3 class="footer__title">Contact Info</h3>
+                    <div class="footer__contact">
+                        <div class="footer__contact-item">
+                            <i class="fas fa-map-marker-alt footer__contact-icon"></i>
+                            <span>123 Innovation Street<br>Tech City, TC 12345</span>
+                        </div>
+                        <div class="footer__contact-item">
+                            <i class="fas fa-phone footer__contact-icon"></i>
+                            <span>+1 (555) 123-4567</span>
+                        </div>
+                        <div class="footer__contact-item">
+                            <i class="fas fa-envelope footer__contact-icon"></i>
+                            <span>hello@trackx.com</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Newsletter -->
+                <div class="footer__section">
+                    <h3 class="footer__title">Stay Updated</h3>
+                    <p class="footer__newsletter-text">
+                        Subscribe to get the latest travel deals and destination updates.
+                    </p>
+                    <form class="footer__newsletter">
+                        <input 
+                            type="email" 
+                            class="footer__newsletter-input" 
+                            placeholder="Enter your email"
+                            required
+                        >
+                        <button type="submit" class="footer__newsletter-button">
+                            <i class="fas fa-paper-plane"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+
+            <!-- Footer Bottom -->
+            <div class="footer__bottom">
+                <div class="footer__bottom-content">
+                    <p class="footer__copyright">
+                        &copy; 2024 TrackX. All rights reserved.
+                    </p>
+                    <div class="footer__bottom-links">
+                        <a href="#" class="footer__bottom-link">Privacy Policy</a>
+                        <a href="#" class="footer__bottom-link">Terms of Service</a>
+                        <a href="#" class="footer__bottom-link">Cookie Policy</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
